@@ -40,7 +40,7 @@ export default function Hero({ onExploreProjects }) {
         </div>
 
         <p className="hero-desc">
-          Full Stack Developer specializing in React, Node.js, Express, and MongoDB.
+          Generative Ai Engineer.
           I engineer modern, performant web applications with clean code architecture and seamless user experiences.
         </p>
 
