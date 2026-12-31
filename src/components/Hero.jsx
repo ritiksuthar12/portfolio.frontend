@@ -80,7 +80,7 @@ export default function Hero({ onExploreProjects }) {
             <GithubIcon size={18} />
           </a>
           <a
-            href="https://www.linkedin.com/in/ritik-suthar/"
+            href="https://www.linkedin.com/in/ritik-suthar-94360b357?utm_source=share_via&utm_content=profile&utm_medium=member_android"
             target="_blank"
             rel="noopener noreferrer"
             className="social-btn"
